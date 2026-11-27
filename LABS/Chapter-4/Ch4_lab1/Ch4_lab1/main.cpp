@@ -16,5 +16,10 @@ int main()
 	std::cout << "Middle: " << bag.slotValue(1) << std::endl;
 
 
+	//Deep assignment
+	LootBag source{ 3 };
+	source.setSlot(0, 77);
+	//LootBag target{1} = source;
+
 	return 0;
 }

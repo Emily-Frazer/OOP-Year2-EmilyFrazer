@@ -14,7 +14,7 @@ LootBag::LootBag(int t_slotsCount)
 	{
 		m_slotCount = t_slotsCount;
 		m_slots = new int [m_slotCount]; //new array!! yippee
-		for (int i = 0; i <= m_slotCount; i++)
+		for (int i = 0; i < m_slotCount; i++)
 		{
 			m_slots[i] = (i+1) * 10; // make slot 0 =10, 1=20 etc
 		}
@@ -25,6 +25,27 @@ LootBag::~LootBag()
 {
 	//delete array
 	delete[] m_slots;
+}
+
+LootBag& LootBag::operator=(LootBag const& t_other)
+{
+	if (this == &t_other)
+	{
+		return *this; //return the same thing when copying the exact same thing
+		
+	}
+	else if(t_other.m_slotCount > 0)
+	{
+		int* copy = new int[t_other.m_slotCount];
+		std::copy_n(t_other.data(), t_other.m_slotCount, copy);
+		return *this;
+	}
+	else //anything else means null!!!!
+	{
+		int* copy = nullptr; //make bull when 0
+		return *this;
+	}
+
 }
 
 int LootBag::slotCount() const
@@ -53,5 +74,5 @@ bool LootBag::setSlot(int t_index, int t_value)
 int const* LootBag::data() const
 {	
 
-	return nullptr;
+	return m_slots;
 }

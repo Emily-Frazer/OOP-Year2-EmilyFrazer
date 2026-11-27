@@ -72,7 +72,7 @@ Before running, predict the result after `target = source;` followed by changing
 
 - Source slot 0: [complete]
 - Target slot 0: [complete]
-- Do the two live, non-empty `data()` pointers differ? [yes / no]
+- Do the two live, non-empty `data()` pointers differ? [yes]
 
 Actual output:
 

@@ -7,7 +7,7 @@ public:
 	~LootBag();
 
 	LootBag(LootBag const&) = delete;
-	LootBag& operator=(LootBag const&) = delete;
+	LootBag& operator=(LootBag const& t_other);
 
 	int slotCount() const;
 	int slotValue(int t_index) const;
