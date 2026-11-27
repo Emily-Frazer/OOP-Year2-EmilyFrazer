@@ -1,13 +1,13 @@
 # Chapters 4–5 · Practical Lab 01 · Evidence
 ## Loot bag copy console
 
-Student identifier: [complete]
+Student identifier: [c00322789]
 
-Date (YYYY-MM-DD): [complete]
+Date (YYYY-MM-DD): [26/11/21]
 
-Visual Studio version: [complete]
+Visual Studio version: [vs2026]
 
-Repository link (if used): [complete / not used]
+Repository link (if used): [https://github.com/Emily-Frazer/OOP-Year2-EmilyFrazer.git]
 
 **Build:** v145 · C++17 · /W4 · /EHsc · Debug · x64
 
@@ -21,11 +21,11 @@ Do **not** execute shallow owning copies, double deletions, use-after-delete or 
 
 ## 01 · Project created from scratch
 
-- [ ] `Main.cpp` is included in the project.
-- [ ] `LootBag.h` is included in the project.
-- [ ] `LootBag.cpp` is included in the project.
-- [ ] The project builds and prints `Loot bag copy lab`.
-- [ ] I checked the required v145/C++17/Debug/x64 settings.
+- [o ] `Main.cpp` is included in the project.
+- [o ] `LootBag.h` is included in the project.
+- [o ] `LootBag.cpp` is included in the project.
+- [o ] The project builds and prints `Loot bag copy lab`.
+- [o ] I checked the required v145/C++17/Debug/x64 settings.
 
 If the first build failed, what did you fix? [one sentence / not applicable]
 
@@ -33,31 +33,38 @@ If the first build failed, what did you fix? [one sentence / not applicable]
 
 For `LootBag bag{3}`, predict the starting values before running:
 
-- Slot count: [complete]
-- Slot 0: [complete]
-- Slot 2: [complete]
-- Slot 1 after `setSlot(1, 45)`: [complete]
+- Slot count: [3]
+- Slot 0: [10]
+- Slot 2: [30]
+- Slot 1 after `setSlot(1, 45)`: [45]
 
 Observed **Basic bag** output:
 
 ```text
-[paste the Basic bag section here]
+[programming chapter 4 lab 1
+count:3
+first: 10
+last: 30
+middle changed: true
+Middle: 45
+
+]
 ```
 
-Why does the destructor use `delete[]` instead of `delete`? [one sentence]
+Why does the destructor use `delete[]` instead of `delete`? [because we are deleting an array, we need the brackets to tell delete to get rid of the array]
 
-What does `data()` return, and who releases that storage? [one or two sentences]
+What does `data()` return, and who releases that storage? [data returns the pointer and the data in it]
 
 ## 03 · Shallow-copy thought experiment (do not execute)
 
 Imagine `left` owned allocation X and `right` owned allocation Y, then compiler-generated member-wise assignment copied `right` into `left`.
 
-- After the hypothetical assignment, what array does `left` point to? [complete]
-- What array does `right` point to? [complete]
-- What happened to X? [complete]
-- Why could destruction later be unsafe? [one or two sentences]
+- After the hypothetical assignment, what array does `left` point to? [Y]
+- What array does `right` point to? [Y]
+- What happened to X? [x still exists but there is no way to access it anymore]
+- Why could destruction later be unsafe? [you may miss destroying the x array, which if more objects are made and discarded similarly can lear to a memory leak]
 
-Why is a borrowed pointer different from a second owner? [one sentence]
+Why is a borrowed pointer different from a second owner? [a borrowed pointer returns to the original owner, a second owner replaces the original which could lead to the original getting lost]
 
 ## 04 · Deep-copy assignment
 
