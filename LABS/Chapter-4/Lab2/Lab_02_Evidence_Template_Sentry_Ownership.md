@@ -2,10 +2,10 @@
 
 **Chapters 4–5 · Practical lab 02**
 
-Name or student identifier:  
-Date (YYYY-MM-DD):  
-Visual Studio version:  
-Project or repository location:
+Name or student identifier:  emily frazer
+Date (YYYY-MM-DD):  03/12/26
+Visual Studio version:  2026
+Project or repository location: 
 
 Predict before running each relevant stage or reading its expected result. Record actual output and a short explanation. Use the console checks in the lab. Mark checks you could not run and give the reason.
 
@@ -13,19 +13,19 @@ Predict before running each relevant stage or reading its expected result. Recor
 
 Project name:
 
-- [ ] `Main.cpp`
-- [ ] `Bot.h`
-- [ ] `Bot.cpp`
-- [ ] `Score.h`
-- [ ] `Score.cpp`
-- [ ] v145, C++17, `/W4`, `/EHsc`, precompiled headers disabled, Debug / x64
+- [ o] `Main.cpp`
+- [ o] `Bot.h`
+- [o ] `Bot.cpp`
+- [ o] `Score.h`
+- [o ] `Score.cpp`
+- [o ] v145, C++17, `/W4`, `/EHsc`, precompiled headers disabled, Debug / x64
 
 Did the first build succeed?  
 If you had to fix something, what changed?
 
 Actual first console output:
 
-```text
+```Sentry ownership workshop
 
 ```
 
@@ -33,18 +33,24 @@ Actual first console output:
 
 Predict the three Bot 5 lines that should follow the lab heading.
 
-```text
+```+Bot Id: 5
+    Bot Id: 5
+    -BOt id: 5
 
 ```
 
 Actual three lines:
 
-```text
+```+Bot Id: 5
+    Bot Id: 5
+    -BOt id: 5
 
 ```
 
 What triggers the destructor for the local `bot`?  
 Did you remove the temporary block before Stage 03?
+
+i removed the bloack but it did not seem to do anything
 
 ## 03 Move a unique owner
 
@@ -109,7 +115,7 @@ Predict the scores and helper calls with weights `{2, 4, 6}` and four samples. F
 
 Actual output for `Cache check`:
 
-```text
+```
 
 ```
 
