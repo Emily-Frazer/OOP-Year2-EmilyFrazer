@@ -11,5 +11,11 @@ int main()
 {
     std::cout << std::boolalpha;
     std::cout << "Sentry ownership lab\n";
+
+    {
+        //expecting: "+ Bot ID: 5 \nBot ID: 5\n -Bot 5"
+        Bot bot{ 5 };
+        std::cout << "Bot ID: " << bot.id() << std::endl;
+    }
     return 0;
 }
