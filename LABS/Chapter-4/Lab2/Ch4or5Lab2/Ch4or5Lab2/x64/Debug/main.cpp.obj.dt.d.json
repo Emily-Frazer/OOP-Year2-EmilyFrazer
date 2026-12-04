@@ -4,6 +4,8 @@
         "Source": "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-4\\lab2\\ch4or5lab2\\ch4or5lab2\\main.cpp",
         "ProvidedModule": "",
         "Includes": [
+            "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-4\\lab2\\ch4or5lab2\\ch4or5lab2\\bot.h",
+            "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-4\\lab2\\ch4or5lab2\\ch4or5lab2\\score.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\iostream",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\yvals_core.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vcruntime.h",
@@ -127,7 +129,9 @@
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\ctype.h",
             "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\clocale",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\locale.h",
-            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\ostream"
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\ostream",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\vector",
+            "c:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.52.37025\\include\\__msvc_bit_utils.hpp"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-4\\lab2\\ch4or5lab2\\ch4or5lab2\\bot.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-4\\lab2\\ch4or5lab2\\ch4or5lab2\\bot.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
