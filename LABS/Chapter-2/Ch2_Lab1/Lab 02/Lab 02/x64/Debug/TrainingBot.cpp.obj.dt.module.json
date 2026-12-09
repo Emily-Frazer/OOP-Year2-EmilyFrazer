@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Lab 02\\x64\\Debug\\TrainingBot.obj",
+            "outputs": [
+                "Lab 02\\x64\\Debug\\TrainingBot.cpp.obj.dt.module.json",
+                "Lab 02\\x64\\Debug\\TrainingBot.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

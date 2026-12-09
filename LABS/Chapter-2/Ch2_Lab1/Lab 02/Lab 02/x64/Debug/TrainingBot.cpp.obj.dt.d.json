@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-2\\ch2_lab1\\lab 02\\trainingbot.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\daddy\\documents\\emily stuff college\\git\\oop-year2-emilyfrazer\\labs\\chapter-2\\ch2_lab1\\lab 02\\trainingbot.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

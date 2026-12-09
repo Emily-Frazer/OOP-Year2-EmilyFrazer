@@ -13,14 +13,19 @@ int TrainingBot::health() const
 
 void TrainingBot::takeDamage(int t_amount) //makes health go down when called
 {
-	if (m_health > 0)
+	if (t_amount > 0)
 	{
-		m_health -= t_amount;
-		if (m_health <= 0) //dont let it go under 0
+		if (m_health > 0)
 		{
-			m_health = 0;
+			m_health -= t_amount;
+			if (m_health <= 0) //dont let it go under 0
+			{
+				m_health = 0;
+			}
 		}
+
 	}
+
 	
 }
 

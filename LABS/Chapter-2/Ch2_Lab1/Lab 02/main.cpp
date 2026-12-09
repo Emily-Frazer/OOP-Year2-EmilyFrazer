@@ -29,6 +29,8 @@ int main()
     secondBot.takeDamage(1000); 
     std::cout << "Second bot health: " << secondBot.health() << '\n'; 
     std::cout << "Second bot alive: " << secondBot.isAlive() << '\n'; 
+
+    
  
     return 0; 
 }
