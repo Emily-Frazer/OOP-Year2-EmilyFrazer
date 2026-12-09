@@ -1,13 +1,13 @@
 # Chapter 2 · Practical Lab 1 · Evidence
 ## Training bot status console
 
-Name or student identifier: [complete]
+Name or student identifier: [c00322789]
 
-Date (YYYY-MM-DD): [complete]
+Date (YYYY-MM-DD): [09/12/2026]
 
-Repository URL, if used: [complete / not used]
+Repository URL, if used: []
 
-Visual Studio version: [complete]
+Visual Studio version: [2026]
 
 Platform Toolset: v145 · Language: C++17 · Configuration: Debug · Platform: x64
 
@@ -39,21 +39,21 @@ Create the Visual Studio project from scratch before completing this section.
 
 **Project name:**
 
-[complete]
+[Lab02]
 
 **Files currently in the project:**
 
-- [ ] `Main.cpp`
-- [ ] `TrainingBot.h`
-- [ ] `TrainingBot.cpp`
+- [ o] `Main.cpp`
+- [ o] `TrainingBot.h`
+- [ o] `TrainingBot.cpp`
 
 **Build settings checked:**
 
-- [ ] Platform Toolset `v145`
-- [ ] C++ Language Standard `ISO C++17`
-- [ ] Warning Level `/W4`
-- [ ] `Debug`
-- [ ] `x64`
+- [ o] Platform Toolset `v145`
+- [ o] C++ Language Standard `ISO C++17`
+- [ o] Warning Level `/W4`
+- [ o] `Debug`
+- [ o] `x64`
 
 **First successful console output:**
 
@@ -63,11 +63,11 @@ Training bot lab
 
 **Did the starter project build and run successfully?**
 
-[yes / no]
+[yes]
 
 If no, briefly record the problem you fixed:
 
-[complete / not applicable]
+[not applicable]
 
 ---
 

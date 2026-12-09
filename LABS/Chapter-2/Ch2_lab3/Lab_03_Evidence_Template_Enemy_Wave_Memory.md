@@ -146,9 +146,9 @@ Total hp left = 115]
 
 Complete the statements.
 
-`new Enemy[3]` creates ____an array of 3 new enemy objects in memory ________________.
+`new Enemy[3]` creates an array of 3 new enemy objects in memory.
 
-`new Enemy*[3]{}` creates _____an array of 3 new enemy objects in memory_______________ and creates __a pointer to the____ Enemy objects.
+`new Enemy*[3]{}` creates an array of 3 new enemy objects in memory and creates a pointer to the Enemy objects.
 
 ---
 
@@ -186,7 +186,7 @@ class Enemy;
 
 **Why are the copy constructor and copy assignment deleted?**
 
-[]
+[to prevent any unwanted behaviour]
 
 ---
 
@@ -270,9 +270,9 @@ Record the three ownership cases used in the practical.
 
 | Allocation | What exists | Owner | Matching release |
 |---|---|---|---|
-| `new Enemy{}` | [a new enemy object] | [enemy class] | [delete, then make nullptr] |
-| `new Enemy[enemyCount]` | [an enemy object array with a max of enemy count] | [enemy class] | [delete] |
-| `new Enemy[m_count]` inside `EnemyWave` | [an enemy object array with a max of m_count] | [enemy wave class] | [delete] |
+| `new Enemy{}` 		  | [a new enemy object array initialised with no index] | [enemy class] | [delete[], then make nullptr] |
+| `new Enemy[enemyCount]` | [an enemy object array with a max of enemy count] | [enemy class] | [delete[]] |
+| `new Enemy[m_count]` inside `EnemyWave` | [an enemy object array with a max of m_count] | [enemy wave class] | [delete[]] |
 
 ---
 
@@ -329,7 +329,7 @@ Answer each in one or two sentences.
 
 **2. Why does `new Enemy[3]` use `delete[]` rather than `delete`?**
 
-[the Enemy[] is an object array, you need to delete the whole array]
+[the Enemy[] is an object array, you need to delete the whole arraywith delete[] ]
 
 **3. Why does destroying an `EnemyWave` need to release its array?**
 
@@ -355,11 +355,11 @@ Complete this only if you encountered a genuine problem.
 
 **What did I change?**
 
-[ / not applicable]
+[not applicable]
 
 **What happened after rebuilding?**
 
-[ / not applicable]
+[not applicable]
 
 Do not invent an error if you did not encounter one.
 
@@ -381,25 +381,25 @@ Complete only if attempted.
 
 **Actual results:**
 
-[complete / not attempted]
+[not attempted]
 
 ---
 
 ## Final checklist
 
-- [ ] I created the Visual Studio solution and project from scratch.
-- [ ] All five source/header files are included in the project.
-- [ ] The project builds using v145, C++17, `/W4`, Debug and x64.
-- [ ] The single dynamic Enemy is released with `delete`.
-- [ ] The raw Enemy array is released with `delete[]`.
-- [ ] `EnemyWave` rejects counts outside 0–5 without allocating.
-- [ ] `EnemyWave` owns one dynamic Enemy array when its count is positive.
-- [ ] `EnemyWave::~EnemyWave()` releases that array using `delete[]`.
-- [ ] Every array index is validated before use.
-- [ ] Copy construction and copy assignment remain disabled.
-- [ ] Temporary boundary-check code has been removed.
-- [ ] The final console output matches the practical.
-- [ ] The final project builds successfully.
+- [ o] I created the Visual Studio solution and project from scratch.
+- [o ] All five source/header files are included in the project.
+- [o ] The project builds using v145, C++17, `/W4`, Debug and x64.
+- [ o] The single dynamic Enemy is released with `delete`.
+- [ o] The raw Enemy array is released with `delete[]`.
+- [ o] `EnemyWave` rejects counts outside 0–5 without allocating.
+- [ o] `EnemyWave` owns one dynamic Enemy array when its count is positive.
+- [ o] `EnemyWave::~EnemyWave()` releases that array using `delete[]`.
+- [ o] Every array index is validated before use.
+- [ o] Copy construction and copy assignment remain disabled.
+- [ o] Temporary boundary-check code has been removed.
+- [o ] The final console output matches the practical.
+- [o ] The final project builds successfully.
 
 ---
 

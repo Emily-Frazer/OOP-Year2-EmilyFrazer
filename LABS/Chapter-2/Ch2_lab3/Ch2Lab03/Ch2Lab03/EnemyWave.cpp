@@ -7,7 +7,7 @@ EnemyWave::EnemyWave(int t_count)
 	if (t_count < 0 or t_count > 5)
 	{
 		m_count = 0;
-		//m_enemies = nullptr;
+		m_enemies = nullptr;
 	}
 	else
 	{
@@ -21,25 +21,48 @@ EnemyWave::EnemyWave(int t_count)
 //deconstructor
 EnemyWave::~EnemyWave()
 {
-	delete &m_enemies[m_count];
+
+	delete[] m_enemies; //feedback said to release the array, but this is here already? where should i be deleting the array if not here
 }
 
 int EnemyWave::count() const
 {
-	return m_count;
+	if (m_enemies != nullptr)
+	{
+		int count = 0;
+
+		for (int i = 0; i < m_count; i++)
+		{
+			count++;
+	
+		}
+		return count;
+	}
+	else
+	{
+		return 0;
+	}
+
 }
 
 //make the enemy at index take damage
 bool EnemyWave::damageEnemy(int t_index, int t_amount)
 {
-	if (t_index < 0 or t_index > m_count)
+	if (m_enemies != nullptr)
 	{
-		return false;
+		if (t_index < 0 or t_index > m_count) //checking for invalid index
+		{
+			return false;
+		}
+		else
+		{
+			m_enemies[t_index].takeDamage(t_amount);
+			return true;
+		}
 	}
 	else
 	{
-		m_enemies[t_index].takeDamage(t_amount);
-		return true;
+		return 0;
 	}
 	
 }
@@ -47,13 +70,20 @@ bool EnemyWave::damageEnemy(int t_index, int t_amount)
 //get the heath of enemy at index
 int EnemyWave::healthAt(int t_index) const
 {
-	if (t_index < 0 or t_index > m_count)
+	if (m_enemies != nullptr)
 	{
-		return -1; //error invalid index
+		if (t_index < 0 or t_index > m_count) //checking for invalid index
+		{
+			return -1; //error invalid index
+		}
+		else
+		{
+			return m_enemies[t_index].health();
+		}
 	}
 	else
 	{
-		return m_enemies[t_index].health();
+		return 0;
 	}
 	
 }
@@ -61,24 +91,40 @@ int EnemyWave::healthAt(int t_index) const
 //count how many enemies are alivve
 int EnemyWave::aliveCount() const
 {
-	int count = 0;
-	for (int i = 0; i < m_count; i++)
+	if (m_enemies != nullptr)
 	{
-		if (m_enemies[i].isAlive() == true)
+		int count = 0;
+		for (int i = 0; i < m_count; i++)
 		{
-			count++;
+			if (m_enemies[i].isAlive() == true)
+			{
+				count++;
+			}
 		}
+		return count;
 	}
-	return count;
+	else
+	{
+		return 0;
+	}
+	
 }
 
 //add up all the total healths
 int EnemyWave::totalHealth() const
 {
-	int total = 0;
-	for (int i = 0; i < m_count; i++)
+	if (m_enemies != nullptr)
 	{
-		total = total + m_enemies[i].health();  
+		int total = 0;
+		for (int i = 0; i < m_count; i++)
+		{
+			total = total + m_enemies[i].health();
+		}
+		return total;
 	}
-	return total;
+	else 
+	{
+		return 0;
+	}
+	
 }

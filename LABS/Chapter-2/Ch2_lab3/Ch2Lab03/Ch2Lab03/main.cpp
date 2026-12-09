@@ -56,11 +56,13 @@ int main()
 	std::cout << "ENEMY FROM WAVE.H\n Enemy in slot 0 Remaining health: " << wave.healthAt(0) <<
 		"\nEnemy in slot 1 Remaining health: " << wave.healthAt(1) <<
 		"\n nemy in slot 2 Remaining Health: " << wave.healthAt(2) <<
-		"\n\nAlive enemies " << wave.aliveCount() << "\nTotal hp left = " << wave.totalHealth();
+		"\n\nTotal enemies" << wave.count() << "\nAlive enemies " << wave.aliveCount() << "\nTotal hp left = " << wave.totalHealth();
 
 
 	// 4. Invalid wave: no allocation, count 0, total 0.
 	EnemyWave invalid{ 8 };
-	std::cout << "\nINVALID ENEMY FROM WAVE.H\n\nAlive enemies " << invalid.aliveCount() << "\nTotal hp left = " << invalid.totalHealth();
+	std::cout << "\n\nINVALID ENEMY FROM WAVE.H\n\nAlive enemies " << invalid.aliveCount() << "\nTotal hp left = " << invalid.totalHealth();
+
+
 	return 0;
 }
