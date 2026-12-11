@@ -77,25 +77,26 @@ After creating `TrainingBot.h` and `TrainingBot.cpp`, the program should create 
 
 **Expected health before running:**
 
-[complete]
+[100]
 
 **Actual console output:**
 
 ```text
-[copy the relevant output here]
+[First bot
+Starting health: 100]
 ```
 
 **Complete this sentence:**
 
-`TrainingBot` is the ____________________, while `bot` is an ____________________ created from it.
+`TrainingBot` is the base class, while `bot` is an object created from it.
 
 **Why is `m_health` private?**
 
-[one sentence]
+[so that only things within the class or a hierarchy can access it]
 
 **Status:**
 
-[not started / working / complete]
+[complete]
 
 ---
 
@@ -109,11 +110,11 @@ The bot starts at 100 health and takes 25 damage.
 
 **My prediction before running:**
 
-Health will be: [complete]
+Health will be: [75]
 
 **Actual health:**
 
-[complete]
+[After 25 damage: 75]
 
 ### Large damage
 
@@ -121,21 +122,21 @@ Temporarily change the damage amount to 500.
 
 **My prediction before running:**
 
-Health will be: [complete]
+Health will be: [0]
 
 **Actual health:**
 
-[complete]
+[After 500 damage: 0]
 
 **Why should the result be `0` rather than a negative number?**
 
-[one sentence]
+[this is to show the bot is out of hp, rather than make the bot have infinite health by allowing it to have negative numbers]
 
 Return the damage amount to `25` before continuing.
 
 **Status:**
 
-[not started / working / complete]
+[complete]
 
 ---
 
@@ -154,7 +155,7 @@ Alive: true
 **Actual result:**
 
 ```text
-[complete]
+[Alive: true]
 ```
 
 ### After heavy damage
@@ -168,16 +169,16 @@ Alive now: false
 **Actual result:**
 
 ```text
-[complete]
+[Alive now: false]
 ```
 
 **Why is `isAlive()` declared with `const`?**
 
-[one sentence]
+[the function is only looking at the bots health, it doesnt need to edit anything so it can be marked as const]
 
 **Status:**
 
-[not started / working / complete]
+[complete]
 
 ---
 
@@ -192,11 +193,11 @@ TrainingBot secondBot{40};
 
 **Starting health of `firstBot`:**
 
-[complete]
+[100]
 
 **Starting health of `secondBot`:**
 
-[complete]
+[40]
 
 **What does this part of the constructor do?**
 
@@ -204,11 +205,11 @@ TrainingBot secondBot{40};
 : m_health{t_health}
 ```
 
-[one sentence]
+[assigns t_health (a number that is declared with the construction of the bot) to the member variable of health when creating the object, this can allow you to construct objects with custom health for example]
 
 **Status:**
 
-[not started / working / complete]
+[complete]
 
 ---
 
@@ -228,13 +229,13 @@ secondBot.takeDamage(10);
 
 **My prediction before running:**
 
-- `firstBot` health: [complete]
-- `secondBot` health: [complete]
+- `firstBot` health: [75]
+- `secondBot` health: [30]
 
 **Actual values:**
 
-- `firstBot` health: [complete]
-- `secondBot` health: [complete]
+- `firstBot` health: [75]
+- `secondBot` health: [30]
 
 ### Small prediction check
 
@@ -254,23 +255,23 @@ Before running, predict the values.
 
 **Prediction:**
 
-- `firstBot` health: [complete]
-- `secondBot` health: [complete]
+- `firstBot` health: [100]
+- `secondBot` health: [0]
 
 **Actual values:**
 
-- `firstBot` health: [complete]
-- `secondBot` health: [complete]
+- `firstBot` health: [100]
+- `secondBot` health: [0]
 
 Restore the damage amount to `10` afterwards.
 
 **What does this experiment show about two objects created from the same class?**
 
-[one or two sentences]
+[that they are separate objects that will take different damage depeding on what is inputted by the function when it is called to them]
 
 **Status:**
 
-[not started / working / complete]
+[complete]
 
 ---
 
@@ -301,16 +302,30 @@ Second bot alive: false
 **Paste your final console output below:**
 
 ```text
-[copy your final output here]
+[Training bot lab
+
+First bot
+Starting health: 100
+After 25 damage: 75
+Alive: true
+
+Second bot
+Starting health: 40
+After 10 damage: 30
+Alive: true
+
+Heavy damage
+Second bot health: 0
+Second bot alive: false]
 ```
 
 **Does your output match the lab?**
 
-[yes / no]
+[yes]
 
 If no, briefly describe the remaining difference:
 
-[complete / not applicable]
+[not applicable]
 
 ---
 
@@ -320,19 +335,19 @@ Answer each question in one sentence.
 
 **1. What is the difference between `TrainingBot` and `firstBot`?**
 
-[complete]
+[trainingbot is the class that has all the declarations of what will constuct the firstbot, firstbot is the object created by the training bot class]
 
 **2. Why is `m_health` private?**
 
-[complete]
+[to prevent things outside the class from accessing or modifying it]
 
 **3. Why are `health()` and `isAlive()` `const` member functions?**
 
-[complete]
+[because they are only reading the member functions data, they are not editing anything and therefore can be made into const functions]
 
 **4. What does the member initialiser list in `TrainingBot(int t_health)` do?**
 
-[complete]
+[assignt t_health to m_health in the class, this lets you construct a bot with custom health based on what is in the curly brackets when creating the object]
 
 ---
 
@@ -342,15 +357,15 @@ You only need to complete this section if you encountered a real problem.
 
 **What went wrong?**
 
-[complete / no problem recorded]
+[no problem recorded]
 
 **What did I change?**
 
-[complete / not applicable]
+[not applicable]
 
 **What happened after rebuilding?**
 
-[complete / not applicable]
+[not applicable]
 
 Do not invent an error if you did not encounter one.
 
@@ -362,7 +377,7 @@ Complete this section only if you attempted the optional stretch task.
 
 **Did you add `reset()`?**
 
-[yes / no / not attempted]
+[not attempted]
 
 **Expected output after reset:**
 
@@ -373,30 +388,30 @@ After reset: 100
 **Actual output:**
 
 ```text
-[complete / not attempted]
+[not attempted]
 ```
 
 **What does `reset()` change?**
 
-[one sentence / not attempted]
+[not attempted]
 
 ---
 
 ## Final checklist
 
-- [ ] I created the solution and project from scratch.
-- [ ] `Main.cpp`, `TrainingBot.h` and `TrainingBot.cpp` are in the project.
-- [ ] The project builds using C++17, `/W4`, Debug and x64.
-- [ ] `m_health` is private.
-- [ ] `takeDamage()` does not allow health to become negative.
-- [ ] `health()` is `const`.
-- [ ] `isAlive()` is `const`.
-- [ ] The default constructor starts a bot at 100 health.
-- [ ] `TrainingBot(int)` creates a bot with the supplied starting health.
-- [ ] Two `TrainingBot` objects keep separate health values.
-- [ ] My final console output matches the published output.
-- [ ] Any temporary changes used for prediction checks have been restored.
-- [ ] The final project builds successfully.
+- [ o] I created the solution and project from scratch.
+- [o ] `Main.cpp`, `TrainingBot.h` and `TrainingBot.cpp` are in the project.
+- [ o] The project builds using C++17, `/W4`, Debug and x64.
+- [ o] `m_health` is private.
+- [o ] `takeDamage()` does not allow health to become negative.
+- [ o] `health()` is `const`.
+- [ o] `isAlive()` is `const`.
+- [ o] The default constructor starts a bot at 100 health.
+- [o ] `TrainingBot(int)` creates a bot with the supplied starting health.
+- [o ] Two `TrainingBot` objects keep separate health values.
+- [ o] My final console output matches the published output.
+- [o ] Any temporary changes used for prediction checks have been restored.
+- [ o] The final project builds successfully.
 
 ---
 
@@ -404,4 +419,4 @@ After reset: 100
 
 One class concept I can now explain without copying the lab:
 
-[complete]
+[that privating members can prevent other things outside the class from accessing data by accident, paired with the cnst functions it points out how important it is to protect variables you do not want to edit in runtime]
